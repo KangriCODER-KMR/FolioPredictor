@@ -1,0 +1,6 @@
+{
+  "name": "FolioPredict - AI Book Popularity & Market ML Predictor",
+  "description": "Machine learning platform to predict book popularity, ratings, bestseller probability, and market traction using feature regression, SHAP explainability, and Gemini synopsis NLP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
